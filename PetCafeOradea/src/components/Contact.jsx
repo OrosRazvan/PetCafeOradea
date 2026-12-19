@@ -1,6 +1,5 @@
 import Banner from "./Banner";
 import Footer from "./Footer";
-import { FaPhone } from "react-icons/fa6";
 import { IoMdMail } from "react-icons/io";
 import { FaLocationDot } from "react-icons/fa6";
 import { FaInstagram } from "react-icons/fa";
@@ -17,17 +16,6 @@ function Contact() {
         <div className="flex flex-col items-center mt-20">
           <div className="bg-white shadow-2xl rounded-3xl p-6 w-full max-w-4xl relative overflow-hidden lg:max-w-5xl xl:max-w-6xl mt-10 flex justify-center items-center ">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-14 lg:gap-14 justify-center items-start mt-16">
-              {/* Phone Section */}
-              <div className="flex flex-col justify-center items-center space-y-4 lg:space-y-6">
-                <FaPhone className="text-[#633404] text-6xl lg:text-7xl" />
-                <p className="border-b-4 border-[#EF7F00] pb-4 md:text-3xl text-2xl lg:text-3xl xl:text-4xl font-medium text-[#633404]">
-                  Telefon
-                </p>
-                <p className="font-semibold text-2xl md:text-2xl lg:text-2xl xl:text-3xl text-[#EF7F00]">
-                  0773 747 056
-                </p>
-              </div>
-
               {/* Email Section */}
               <div className="flex flex-col justify-center items-center space-y-4 lg:space-y-6">
                 <IoMdMail className="text-[#633404] text-6xl lg:text-7xl" />
